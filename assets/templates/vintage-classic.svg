@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="800" viewBox="0 0 600 800" role="img" aria-labelledby="title desc">
+  <title id="title">Vintage Classic wedding invitation template preview</title>
+  <desc id="desc">Vintage parchment wedding invitation preview.</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7e4bd"/>
+      <stop offset=".55" stop-color="#ead0a0"/>
+      <stop offset="1" stop-color="#cfa76a"/>
+    </linearGradient>
+    <pattern id="grain" width="60" height="60" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="17" r="2" fill="#7c4a1d" opacity=".08"/>
+      <circle cx="45" cy="35" r="1.5" fill="#7c4a1d" opacity=".09"/>
+      <circle cx="26" cy="51" r="1" fill="#7c4a1d" opacity=".08"/>
+    </pattern>
+  </defs>
+  <rect width="600" height="800" fill="url(#paper)"/>
+  <rect width="600" height="800" fill="url(#grain)"/>
+  <rect x="58" y="58" width="484" height="684" rx="8" fill="none" stroke="#5c4033" stroke-width="3"/>
+  <rect x="82" y="82" width="436" height="636" rx="4" fill="none" stroke="#5c4033" stroke-opacity=".42"/>
+  <path d="M125 148 C192 122 242 132 300 174 C358 132 408 122 475 148" fill="none" stroke="#5c4033" stroke-width="2"/>
+  <text x="300" y="245" text-anchor="middle" font-family="Georgia, serif" font-size="19" letter-spacing="5" fill="#5c4033">VINTAGE CLASSIC</text>
+  <text x="300" y="342" text-anchor="middle" font-family="Georgia, serif" font-size="64" fill="#3f2517">Surya</text>
+  <text x="300" y="395" text-anchor="middle" font-family="Georgia, serif" font-size="38" fill="#7c4a1d">&amp;</text>
+  <text x="300" y="458" text-anchor="middle" font-family="Georgia, serif" font-size="64" fill="#3f2517">Ratih</text>
+  <text x="300" y="532" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#5c4033">A timeless celebration</text>
+  <text x="300" y="574" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" letter-spacing="2" fill="#5c4033">24 DECEMBER 2026</text>
+  <rect x="190" y="630" width="220" height="48" rx="4" fill="#5c4033"/>
+  <text x="300" y="661" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#f7e4bd">OPEN LETTER</text>
+</svg>

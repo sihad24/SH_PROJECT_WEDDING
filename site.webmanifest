@@ -1,0 +1,10 @@
+{
+  "name": "SHIHAD_Project",
+  "short_name": "SHIHAD",
+  "description": "Website undangan pernikahan digital premium.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#EAB308",
+  "icons": []
+}

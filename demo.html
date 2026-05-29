@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Demo website undangan pernikahan digital SHIHAD_Project.">
+    <meta property="og:title" content="Demo Undangan Digital | SHIHAD_Project">
+    <meta property="og:description" content="Lihat demo website undangan pernikahan digital interaktif dari SHIHAD_Project.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/templates/royal-gold.svg">
+    <meta name="twitter:card" content="summary_large_image">
+    <title>Demo Undangan | SHIHAD_Project</title>
+    <link rel="manifest" href="site.webmanifest">
+    <link rel="icon" href="assets/templates/royal-gold.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="assets/templates/royal-gold.svg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        :root {
+            --bg: #0b0906;
+            --surface: #17110a;
+            --text: #fff7d6;
+            --muted: #d8c58f;
+            --accent: #facc15;
+            --accent-soft: rgba(250, 204, 21, 0.16);
+            --border: rgba(250, 204, 21, 0.28);
+            --nav: rgba(11, 9, 6, 0.82);
+            --photo-soft: rgba(250, 204, 21, 0.28);
+            --photo-base: rgba(255, 255, 255, 0.07);
+        }
+
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--text);
+            font-family: "Plus Jakarta Sans", sans-serif;
+            overflow-x: hidden;
+        }
+
+        .theme-minimal {
+            --bg: #f8fafc;
+            --surface: #ffffff;
+            --text: #111827;
+            --muted: #64748b;
+            --accent: #111827;
+            --accent-soft: rgba(17, 24, 39, 0.08);
+            --border: rgba(17, 24, 39, 0.18);
+            --nav: rgba(255, 255, 255, 0.88);
+            --photo-soft: rgba(17, 24, 39, 0.16);
+            --photo-base: rgba(17, 24, 39, 0.06);
+        }
+        .theme-islamic {
+            --bg: #052e28;
+            --surface: #083b33;
+            --text: #f0fdf4;
+            --muted: #bbf7d0;
+            --accent: #facc15;
+            --accent-soft: rgba(250, 204, 21, 0.15);
+            --border: rgba(250, 204, 21, 0.26);
+            --nav: rgba(5, 46, 40, 0.86);
+            --photo-soft: rgba(250, 204, 21, 0.22);
+            --photo-base: rgba(255, 255, 255, 0.07);
+        }
+        .theme-floral {
+            --bg: #fff1f2;
+            --surface: #ffffff;
+            --text: #7c2d12;
+            --muted: #9f1239;
+            --accent: #be185d;
+            --accent-soft: rgba(190, 24, 93, 0.12);
+            --border: rgba(190, 24, 93, 0.22);
+            --nav: rgba(255, 255, 255, 0.88);
+            --photo-soft: rgba(190, 24, 93, 0.18);
+            --photo-base: rgba(190, 24, 93, 0.06);
+        }
+        .theme-dark {
+            --bg: #050505;
+            --surface: #111111;
+            --text: #ffffff;
+            --muted: #a1a1aa;
+            --accent: #facc15;
+            --accent-soft: rgba(250, 204, 21, 0.12);
+            --border: rgba(250, 204, 21, 0.24);
+            --nav: rgba(5, 5, 5, 0.86);
+            --photo-soft: rgba(250, 204, 21, 0.18);
+            --photo-base: rgba(255, 255, 255, 0.07);
+        }
+        .theme-korean {
+            --bg: #fdf2f8;
+            --surface: #ffffff;
+            --text: #3f3f46;
+            --muted: #71717a;
+            --accent: #fb7185;
+            --accent-soft: rgba(251, 113, 133, 0.14);
+            --border: rgba(251, 113, 133, 0.24);
+            --nav: rgba(255, 255, 255, 0.88);
+            --photo-soft: rgba(251, 113, 133, 0.18);
+            --photo-base: rgba(251, 113, 133, 0.06);
+        }
+        .theme-vintage {
+            --bg: #ead0a0;
+            --surface: #f7e4bd;
+            --text: #3f2517;
+            --muted: #5c4033;
+            --accent: #5c4033;
+            --accent-soft: rgba(92, 64, 51, 0.14);
+            --border: rgba(92, 64, 51, 0.25);
+            --nav: rgba(247, 228, 189, 0.88);
+            --photo-soft: rgba(92, 64, 51, 0.18);
+            --photo-base: rgba(92, 64, 51, 0.06);
+        }
+        .theme-nature {
+            --bg: #07130b;
+            --surface: #0b1f12;
+            --text: #f0fdf4;
+            --muted: #bbf7d0;
+            --accent: #bef264;
+            --accent-soft: rgba(190, 242, 100, 0.13);
+            --border: rgba(190, 242, 100, 0.24);
+            --nav: rgba(7, 19, 11, 0.86);
+            --photo-soft: rgba(190, 242, 100, 0.18);
+            --photo-base: rgba(255, 255, 255, 0.06);
+        }
+        .theme-traditional {
+            --bg: #2b1208;
+            --surface: #4a1f0c;
+            --text: #fff7ed;
+            --muted: #fde68a;
+            --accent: #facc15;
+            --accent-soft: rgba(250, 204, 21, 0.14);
+            --border: rgba(250, 204, 21, 0.25);
+            --nav: rgba(43, 18, 8, 0.86);
+            --photo-soft: rgba(250, 204, 21, 0.2);
+            --photo-base: rgba(255, 255, 255, 0.06);
+        }
+        .theme-cinematic {
+            --bg: #050505;
+            --surface: #111111;
+            --text: #ffffff;
+            --muted: #d1d5db;
+            --accent: #ef4444;
+            --accent-soft: rgba(239, 68, 68, 0.16);
+            --border: rgba(239, 68, 68, 0.28);
+            --nav: rgba(5, 5, 5, 0.86);
+            --photo-soft: rgba(239, 68, 68, 0.2);
+            --photo-base: rgba(255, 255, 255, 0.06);
+        }
+
+        .surface {
+            background: var(--surface);
+            border: 1px solid var(--border);
+        }
+        .muted {
+            color: var(--muted);
+        }
+        .accent-bg {
+            background: var(--accent);
+            color: var(--bg);
+        }
+        .accent-text {
+            color: var(--accent);
+        }
+        .soft-bg {
+            background: var(--accent-soft);
+        }
+        .photo-tile {
+            background:
+                linear-gradient(135deg, var(--photo-soft), transparent 62%),
+                linear-gradient(180deg, var(--photo-base), var(--surface));
+        }
+        .section {
+            scroll-margin-top: 86px;
+        }
+        .nav-link:hover {
+            background: var(--accent-soft);
+        }
+        .hidden-panel {
+            display: none;
+        }
+        .toast {
+            transform: translateY(20px);
+            opacity: 0;
+            pointer-events: none;
+            transition: all 0.25s ease;
+        }
+        .toast.show {
+            transform: translateY(0);
+            opacity: 1;
+        }
+        .timeline::before {
+            content: "";
+            position: absolute;
+            left: 0.56rem;
+            top: 0.35rem;
+            bottom: 0.35rem;
+            width: 1px;
+            background: var(--border);
+        }
+        .reveal {
+            opacity: 0;
+            transform: translateY(26px);
+            transition: opacity 0.7s ease, transform 0.7s ease;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+    <nav class="fixed inset-x-0 top-0 z-40 border-b backdrop-blur-xl" style="background: var(--nav); border-color: var(--border);">
+        <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3">
+            <a href="index.html#templates" class="flex items-center gap-2 text-sm font-bold">
+                <span class="flex h-8 w-8 items-center justify-center rounded-full accent-bg">S</span>
+                SHIHAD Demo
+            </a>
+            <div class="hidden items-center gap-2 text-xs md:flex">
+                <a href="#home" class="nav-link rounded-full px-3 py-2">Home</a>
+                <a href="#story" class="nav-link rounded-full px-3 py-2">Story</a>
+                <a href="#event" class="nav-link rounded-full px-3 py-2">Acara</a>
+                <a href="#gallery" class="nav-link rounded-full px-3 py-2">Galeri</a>
+                <a href="#rsvp" class="nav-link rounded-full px-3 py-2">RSVP</a>
+            </div>
+            <button id="music-btn" type="button" class="rounded-full border px-4 py-2 text-xs font-bold" style="border-color: var(--border);">
+                <i class="fas fa-music mr-1"></i><span>Musik</span>
+            </button>
+        </div>
+    </nav>
+
+    <main id="demo-root"></main>
+
+    <div id="toast" class="toast fixed bottom-5 left-1/2 z-50 -translate-x-1/2 rounded-full px-4 py-2 text-xs font-bold accent-bg">Demo aktif</div>
+
+    <script>
+        const templateData = [
+            { name: 'Royal Gold', img: 'assets/templates/royal-gold.svg', premium: true, theme: '', couple: 'Romeo & Juliet', date: 'Minggu, 24 Desember 2026', venue: 'Royal Ballroom Bandung', desc: 'Elegan dengan sentuhan emas kerajaan' },
+            { name: 'Minimalist White', img: 'assets/templates/minimalist-white.svg', premium: false, theme: 'theme-minimal', couple: 'Alya & Rafi', date: 'Sabtu, 12 Oktober 2026', venue: 'Gedung Serbaguna Kota', desc: 'Bersih, modern, dan fokus pada tipografi' },
+            { name: 'Islamic Premium', img: 'assets/templates/islamic-premium.svg', premium: true, theme: 'theme-islamic', couple: 'Hasan & Aisha', date: 'Ahad, 8 November 2026', venue: 'Masjid Agung Bandung', desc: 'Ornamen kaligrafi dengan nuansa sakral' },
+            { name: 'Floral Garden', img: 'assets/templates/floral-garden.svg', premium: false, theme: 'theme-floral', couple: 'Nadia & Fajar', date: 'Minggu, 19 Juli 2026', venue: 'Taman Anggrek Venue', desc: 'Desain cantik dengan bunga cat air' },
+            { name: 'Dark Elegant', img: 'assets/templates/dark-elegant.svg', premium: true, theme: 'theme-dark', couple: 'Arkan & Maya', date: 'Jumat, 6 Februari 2026', venue: 'The Grand Hall', desc: 'Nuansa gelap eksklusif' },
+            { name: 'Korean Aesthetic', img: 'assets/templates/korean-aesthetic.svg', premium: false, theme: 'theme-korean', couple: 'Dara & Joon', date: 'Sabtu, 14 Maret 2026', venue: 'Cafe Terrace Garden', desc: 'Warna pastel lembut ala drakor' },
+            { name: 'Vintage Classic', img: 'assets/templates/vintage-classic.svg', premium: true, theme: 'theme-vintage', couple: 'Surya & Ratih', date: 'Kamis, 21 Mei 2026', venue: 'Pendopo Heritage', desc: 'Nostalgia dengan tekstur kertas kuno' },
+            { name: 'Nature Outdoor', img: 'assets/templates/nature-outdoor.svg', premium: false, theme: 'theme-nature', couple: 'Laras & Bagas', date: 'Minggu, 30 Agustus 2026', venue: 'Pine Hill Garden', desc: 'Tema dedaunan rustic untuk outdoor' },
+            { name: 'Traditional Indonesia', img: 'assets/templates/traditional-indonesia.svg', premium: true, theme: 'theme-traditional', couple: 'Dewi & Arya', date: 'Sabtu, 17 Januari 2026', venue: 'Balai Adat Nusantara', desc: 'Motif batik dan adat nusantara' },
+            { name: 'Cinematic Interactive', img: 'assets/templates/cinematic-interactive.svg', premium: true, theme: 'theme-cinematic', couple: 'Raka & Kirana', date: 'Sabtu, 28 November 2026', venue: 'Skyline Rooftop', desc: 'Animasi seperti trailer film' }
+        ];
+
+        function escapeHTML(value) {
+            return String(value).replace(/[&<>"']/g, (character) => ({
+                '&': '&amp;',
+                '<': '&lt;',
+                '>': '&gt;',
+                '"': '&quot;',
+                "'": '&#39;'
+            }[character]));
+        }
+
+        function getTemplate() {
+            const params = new URLSearchParams(window.location.search);
+            const requested = params.get('template');
+            return templateData.find((item) => item.name.toLowerCase() === String(requested).toLowerCase()) || templateData[0];
+        }
+
+        function getThemeCopy(item) {
+            const name = item.name.toLowerCase();
+            const base = {
+                label: item.premium ? 'Premium Wedding Invitation' : 'Digital Wedding Invitation',
+                quote: 'Dengan penuh cinta, kami mengundang Bapak/Ibu/Saudara/i untuk hadir dan menjadi bagian dari hari bahagia kami.',
+                icon: 'fa-heart',
+                dress: 'Gold, black, atau earth tone',
+                gift: 'Amplop Digital'
+            };
+            if (name.includes('minimalist')) return { ...base, label: 'Clean Invitation', quote: 'Sederhana, rapi, dan hangat untuk kabar bahagia yang mudah dibaca semua tamu.', icon: 'fa-circle', dress: 'Putih, abu, atau navy' };
+            if (name.includes('islamic')) return { ...base, label: 'Bismillahirrahmanirrahim', quote: 'Semoga Allah memberkahi dan menyatukan kami dalam kebaikan.', icon: 'fa-mosque', dress: 'Putih, emerald, atau gold', gift: 'Amplop Digital Syariah' };
+            if (name.includes('floral')) return { ...base, label: 'Garden Wedding', quote: 'Di antara bunga dan doa terbaik, kisah kami bertumbuh menuju janji seumur hidup.', icon: 'fa-spa', dress: 'Pastel, rose, atau sage' };
+            if (name.includes('dark')) return { ...base, label: 'Evening Reception', quote: 'Sebuah malam penuh cahaya, musik, dan cerita cinta yang ingin kami rayakan bersama.', icon: 'fa-gem', dress: 'Black formal atau champagne' };
+            if (name.includes('korean')) return { ...base, label: 'Soft Romantic Day', quote: 'Hari kecil yang hangat, penuh senyum, foto manis, dan ucapan dari orang terdekat.', icon: 'fa-cloud', dress: 'Blush, cream, atau soft blue' };
+            if (name.includes('vintage')) return { ...base, label: 'Classic Love Letter', quote: 'Seperti surat lama yang disimpan baik-baik, kami ingin mengabadikan janji ini.', icon: 'fa-feather', dress: 'Cokelat, ivory, atau maroon' };
+            if (name.includes('nature')) return { ...base, label: 'Outdoor Wedding', quote: 'Di bawah langit terbuka dan udara segar, kami memulai babak baru kehidupan.', icon: 'fa-leaf', dress: 'Sage, olive, atau linen' };
+            if (name.includes('traditional')) return { ...base, label: 'Pernikahan Adat Nusantara', quote: 'Dengan hormat dan bahagia, kami mengundang keluarga besar menyaksikan acara adat kami.', icon: 'fa-fan', dress: 'Batik atau busana formal' };
+            if (name.includes('cinematic')) return { ...base, label: 'A Wedding Story', quote: 'Satu layar, satu cerita, satu hari yang akan diputar ulang dalam ingatan selamanya.', icon: 'fa-film', dress: 'Black, red, atau silver' };
+            return base;
+        }
+
+        function renderDemo(item) {
+            const copy = getThemeCopy(item);
+            const orderUrl = `index.html?template=${encodeURIComponent(item.name)}#order-data`;
+            document.body.className = item.theme;
+            document.title = `${item.name} Demo | SHIHAD_Project`;
+
+            document.getElementById('demo-root').innerHTML = `
+                <section id="home" class="section relative min-h-screen overflow-hidden px-4 pt-24">
+                    <img src="${escapeHTML(item.img)}" alt="" class="absolute inset-0 h-full w-full object-cover opacity-25">
+                    <div class="absolute inset-0" style="background: linear-gradient(180deg, transparent, var(--bg));"></div>
+                    <div class="relative mx-auto flex min-h-[calc(100vh-6rem)] max-w-5xl items-end pb-14">
+                        <div class="max-w-3xl reveal">
+                            <div class="mb-5 inline-flex items-center gap-2 rounded-full px-4 py-2 text-xs font-bold soft-bg accent-text">
+                                <i class="fas ${copy.icon}"></i>${escapeHTML(copy.label)}
+                            </div>
+                            <p class="mb-4 text-sm uppercase tracking-[0.35em] muted">The Wedding Of</p>
+                            <h1 class="font-serif text-6xl font-bold leading-tight md:text-8xl">${escapeHTML(item.couple)}</h1>
+                            <p class="mt-6 max-w-xl text-lg leading-relaxed muted">${escapeHTML(copy.quote)}</p>
+                            <div class="mt-8 flex flex-wrap gap-3">
+                                <button id="open-invitation" type="button" class="rounded-full px-6 py-3 font-bold accent-bg">Buka Undangan</button>
+                                <a href="${orderUrl}" class="rounded-full border px-6 py-3 font-bold" style="border-color: var(--border);">Pesan Template Ini</a>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="countdown" class="section px-4 py-16">
+                    <div class="mx-auto grid max-w-4xl gap-4 sm:grid-cols-4">
+                        ${['24 Hari', '08 Jam', '56 Menit', '12 Detik'].map((itemText) => `
+                            <div class="surface reveal rounded-2xl p-6 text-center">
+                                <p class="font-serif text-4xl font-bold">${itemText.split(' ')[0]}</p>
+                                <p class="mt-2 text-xs font-bold uppercase tracking-[0.2em] muted">${itemText.split(' ')[1]}</p>
+                            </div>
+                        `).join('')}
+                    </div>
+                </section>
+
+                <section id="story" class="section px-4 py-16">
+                    <div class="mx-auto max-w-4xl">
+                        <div class="mb-8 text-center reveal">
+                            <p class="text-xs font-bold uppercase tracking-[0.3em] accent-text">Love Story</p>
+                            <h2 class="mt-3 font-serif text-4xl font-bold">Perjalanan Kami</h2>
+                        </div>
+                        <div class="surface reveal rounded-3xl p-6 md:p-8">
+                            <div class="timeline relative grid gap-6 pl-8">
+                                ${['Pertama bertemu dan saling mengenal', 'Keluarga bertemu dalam acara lamaran', 'Kami menuju hari bahagia bersama doa terbaik'].map((text, index) => `
+                                    <div class="relative">
+                                        <span class="absolute -left-8 top-1 flex h-4 w-4 rounded-full accent-bg"></span>
+                                        <p class="font-bold">${escapeHTML(text)}</p>
+                                        <p class="mt-1 text-sm muted">${2022 + index} - Momen ini bisa diganti sesuai cerita pasangan.</p>
+                                    </div>
+                                `).join('')}
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="event" class="section px-4 py-16">
+                    <div class="mx-auto grid max-w-5xl gap-6 md:grid-cols-2">
+                        <div class="surface reveal rounded-3xl p-6 md:p-8">
+                            <p class="text-xs font-bold uppercase tracking-[0.3em] accent-text">Akad Nikah</p>
+                            <h2 class="mt-3 font-serif text-4xl font-bold">${escapeHTML(item.date)}</h2>
+                            <p class="mt-4 muted">08.00 WIB - selesai</p>
+                            <p class="mt-6 font-bold">${escapeHTML(item.venue)}</p>
+                            <p class="mt-2 text-sm muted">Alamat lengkap dan maps dapat disesuaikan dengan data pembeli.</p>
+                        </div>
+                        <div class="surface reveal rounded-3xl p-6 md:p-8">
+                            <p class="text-xs font-bold uppercase tracking-[0.3em] accent-text">Resepsi</p>
+                            <h2 class="mt-3 font-serif text-4xl font-bold">11.00 WIB</h2>
+                            <p class="mt-4 muted">Open gate sampai selesai</p>
+                            <div class="mt-6 rounded-2xl p-4 soft-bg">
+                                <p class="font-bold">Dress Code</p>
+                                <p class="mt-1 text-sm muted">${escapeHTML(copy.dress)}</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="gallery" class="section px-4 py-16">
+                    <div class="mx-auto max-w-5xl">
+                        <div class="mb-8 flex items-end justify-between gap-4 reveal">
+                            <div>
+                                <p class="text-xs font-bold uppercase tracking-[0.3em] accent-text">Gallery</p>
+                                <h2 class="mt-3 font-serif text-4xl font-bold">Momen Prewedding</h2>
+                            </div>
+                            <p id="gallery-status" class="text-sm muted">Foto 1 dipilih</p>
+                        </div>
+                        <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+                            ${[1, 2, 3, 4, 5, 6, 7, 8].map((number) => `
+                                <button type="button" data-gallery="Foto ${number}" class="photo-tile reveal min-h-56 rounded-3xl border p-4 text-left transition hover:-translate-y-1" style="border-color: var(--border);">
+                                    <span class="rounded-full px-3 py-1 text-xs font-bold soft-bg">Foto ${number}</span>
+                                </button>
+                            `).join('')}
+                        </div>
+                    </div>
+                </section>
+
+                <section id="rsvp" class="section px-4 py-16">
+                    <div class="mx-auto grid max-w-5xl gap-6 md:grid-cols-[1.1fr_0.9fr]">
+                        <div class="surface reveal rounded-3xl p-6 md:p-8">
+                            <p class="text-xs font-bold uppercase tracking-[0.3em] accent-text">RSVP Online</p>
+                            <h2 class="mt-3 font-serif text-4xl font-bold">Konfirmasi Kehadiran</h2>
+                            <div class="mt-6 grid gap-3 sm:grid-cols-2">
+                                <button type="button" data-rsvp="Hadir" class="rsvp-btn rounded-2xl border px-5 py-4 font-bold" style="border-color: var(--border);">Saya Hadir</button>
+                                <button type="button" data-rsvp="Titip Doa" class="rsvp-btn rounded-2xl border px-5 py-4 font-bold" style="border-color: var(--border);">Titip Doa</button>
+                            </div>
+                            <p id="rsvp-status" class="mt-4 text-sm muted">Belum ada pilihan RSVP.</p>
+                        </div>
+                        <div class="surface reveal rounded-3xl p-6 md:p-8">
+                            <p class="text-xs font-bold uppercase tracking-[0.3em] accent-text">${escapeHTML(copy.gift)}</p>
+                            <h2 class="mt-3 font-serif text-3xl font-bold">Kirim Hadiah</h2>
+                            <button id="gift-toggle" type="button" class="mt-6 rounded-2xl px-5 py-3 font-bold accent-bg">Buka Amplop</button>
+                            <div id="gift-panel" class="hidden-panel mt-5 rounded-2xl p-4 soft-bg">
+                                <p class="font-bold">BCA 1234567890</p>
+                                <p class="mt-1 text-sm muted">a.n. ${escapeHTML(item.couple.split('&')[0].trim())}</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="wishes" class="section px-4 py-16">
+                    <div class="surface reveal mx-auto max-w-4xl rounded-3xl p-6 md:p-8">
+                        <p class="text-xs font-bold uppercase tracking-[0.3em] accent-text">Ucapan Tamu</p>
+                        <h2 class="mt-3 font-serif text-4xl font-bold">Kirim Doa Terbaik</h2>
+                        <form id="wish-form" class="mt-6 grid gap-3 sm:grid-cols-[1fr_auto]">
+                            <input id="wish-input" class="rounded-2xl border bg-transparent px-5 py-4 outline-none" style="border-color: var(--border);" type="text" placeholder="Tulis ucapan demo...">
+                            <button type="submit" class="rounded-2xl px-6 py-4 font-bold accent-bg">Kirim</button>
+                        </form>
+                        <div id="wish-list" class="mt-6 grid gap-3">
+                            <div class="rounded-2xl border p-4 text-sm" style="border-color: var(--border);">
+                                <p class="font-bold">Rina</p>
+                                <p class="mt-1 muted">Selamat menempuh hidup baru, semoga bahagia selalu.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="maps" class="section px-4 py-16">
+                    <div class="surface reveal mx-auto max-w-5xl rounded-3xl p-6 md:p-8">
+                        <div class="grid gap-6 md:grid-cols-[0.8fr_1.2fr]">
+                            <div>
+                                <p class="text-xs font-bold uppercase tracking-[0.3em] accent-text">Google Maps</p>
+                                <h2 class="mt-3 font-serif text-4xl font-bold">${escapeHTML(item.venue)}</h2>
+                                <p class="mt-4 muted">Klik tombol untuk membuka simulasi rute lokasi acara.</p>
+                                <button id="map-toggle" type="button" class="mt-6 rounded-2xl px-5 py-3 font-bold accent-bg">Lihat Rute</button>
+                            </div>
+                            <div id="map-panel" class="hidden-panel min-h-72 rounded-3xl border p-5 photo-tile" style="border-color: var(--border);">
+                                <div class="flex h-full items-center justify-center text-center">
+                                    <div>
+                                        <i class="fas fa-location-dot mb-4 text-5xl accent-text"></i>
+                                        <p class="font-bold">Rute demo aktif</p>
+                                        <p class="mt-2 text-sm muted">Nanti dapat dihubungkan ke Google Maps asli.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <footer class="px-4 py-12 text-center">
+                    <p class="font-serif text-3xl font-bold">${escapeHTML(item.couple)}</p>
+                    <p class="mt-3 text-sm muted">Demo template ${escapeHTML(item.name)} by SHIHAD_Project</p>
+                    <a href="${orderUrl}" class="mt-6 inline-flex rounded-full px-6 py-3 font-bold accent-bg">Gunakan Template Ini</a>
+                </footer>
+            `;
+        }
+
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            toast.textContent = message;
+            toast.classList.add('show');
+            window.clearTimeout(showToast.timeout);
+            showToast.timeout = window.setTimeout(() => toast.classList.remove('show'), 1600);
+        }
+
+        function bindDemo() {
+            document.getElementById('open-invitation')?.addEventListener('click', () => {
+                document.getElementById('countdown')?.scrollIntoView({ behavior: 'smooth' });
+                showToast('Undangan demo dibuka');
+            });
+
+            document.getElementById('music-btn')?.addEventListener('click', (event) => {
+                const button = event.currentTarget;
+                const active = button.classList.toggle('accent-bg');
+                button.querySelector('i').className = active ? 'fas fa-pause mr-1' : 'fas fa-music mr-1';
+                button.querySelector('span').textContent = active ? 'Musik Aktif' : 'Musik';
+                showToast(active ? 'Musik demo aktif' : 'Musik demo dijeda');
+            });
+
+            document.querySelectorAll('[data-gallery]').forEach((button) => {
+                button.addEventListener('click', () => {
+                    document.getElementById('gallery-status').textContent = `${button.dataset.gallery} dipilih`;
+                    showToast(`${button.dataset.gallery} dibuka`);
+                });
+            });
+
+            document.querySelectorAll('[data-rsvp]').forEach((button) => {
+                button.addEventListener('click', () => {
+                    document.querySelectorAll('[data-rsvp]').forEach((item) => item.classList.remove('accent-bg'));
+                    button.classList.add('accent-bg');
+                    document.getElementById('rsvp-status').textContent = `RSVP tersimpan: ${button.dataset.rsvp}.`;
+                    showToast('RSVP demo tersimpan');
+                });
+            });
+
+            document.getElementById('gift-toggle')?.addEventListener('click', () => {
+                document.getElementById('gift-panel').classList.toggle('hidden-panel');
+                showToast('Amplop digital dibuka');
+            });
+
+            document.getElementById('map-toggle')?.addEventListener('click', () => {
+                document.getElementById('map-panel').classList.toggle('hidden-panel');
+                showToast('Maps demo dibuka');
+            });
+
+            document.getElementById('wish-form')?.addEventListener('submit', (event) => {
+                event.preventDefault();
+                const input = document.getElementById('wish-input');
+                const message = input.value.trim() || 'Selamat ya, semoga lancar sampai hari H.';
+                document.getElementById('wish-list').insertAdjacentHTML('afterbegin', `
+                    <div class="rounded-2xl border p-4 text-sm" style="border-color: var(--border);">
+                        <p class="font-bold">Tamu Demo</p>
+                        <p class="mt-1 muted">${escapeHTML(message)}</p>
+                    </div>
+                `);
+                input.value = '';
+                showToast('Ucapan demo terkirim');
+            });
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) entry.target.classList.add('active');
+                });
+            }, { threshold: 0.12 });
+            document.querySelectorAll('.reveal').forEach((item) => observer.observe(item));
+        }
+
+        renderDemo(getTemplate());
+        bindDemo();
+    </script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="800" viewBox="0 0 600 800" role="img" aria-labelledby="title desc">
+  <title id="title">Traditional Indonesia wedding invitation template preview</title>
+  <desc id="desc">Indonesian traditional wedding invitation preview with batik-inspired motif.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3b1608"/>
+      <stop offset=".55" stop-color="#6b2f12"/>
+      <stop offset="1" stop-color="#1f0d06"/>
+    </linearGradient>
+    <pattern id="batik" width="96" height="96" patternUnits="userSpaceOnUse">
+      <path d="M48 10 C70 22 70 74 48 86 C26 74 26 22 48 10 Z" fill="none" stroke="#facc15" stroke-opacity=".2" stroke-width="2"/>
+      <circle cx="48" cy="48" r="13" fill="none" stroke="#facc15" stroke-opacity=".22"/>
+      <path d="M0 48 H96 M48 0 V96" stroke="#facc15" stroke-opacity=".08"/>
+    </pattern>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <rect width="600" height="800" fill="url(#batik)"/>
+  <rect x="60" y="70" width="480" height="660" rx="10" fill="#2b1208" fill-opacity=".78" stroke="#facc15" stroke-width="3"/>
+  <path d="M96 126 H504 V674 H96 Z" fill="none" stroke="#facc15" stroke-opacity=".38"/>
+  <path d="M300 130 L346 190 H254 Z" fill="#facc15"/>
+  <path d="M216 190 H384 L350 232 H250 Z" fill="#f59e0b"/>
+  <text x="300" y="302" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" letter-spacing="4" fill="#fde68a">TRADITIONAL INDONESIA</text>
+  <text x="300" y="391" text-anchor="middle" font-family="Georgia, serif" font-size="60" fill="#ffffff">Dewi</text>
+  <text x="300" y="445" text-anchor="middle" font-family="Georgia, serif" font-size="42" fill="#facc15">&amp;</text>
+  <text x="300" y="507" text-anchor="middle" font-family="Georgia, serif" font-size="60" fill="#ffffff">Arya</text>
+  <text x="300" y="574" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#fde68a">Resepsi Adat Nusantara</text>
+  <rect x="178" y="626" width="244" height="52" rx="26" fill="#facc15"/>
+  <text x="300" y="659" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#2b1208">BUKA UNDANGAN</text>
+</svg>

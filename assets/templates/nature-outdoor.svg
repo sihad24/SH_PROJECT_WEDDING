@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="800" viewBox="0 0 600 800" role="img" aria-labelledby="title desc">
+  <title id="title">Nature Outdoor wedding invitation template preview</title>
+  <desc id="desc">Outdoor green wedding invitation preview with leaves.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#16351f"/>
+      <stop offset="1" stop-color="#07130b"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fde68a"/>
+      <stop offset="1" stop-color="#84cc16"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <circle cx="300" cy="218" r="138" fill="url(#sun)" opacity=".22"/>
+  <g fill="#86efac" opacity=".62">
+    <ellipse cx="97" cy="146" rx="24" ry="58" transform="rotate(-34 97 146)"/>
+    <ellipse cx="145" cy="116" rx="18" ry="48" transform="rotate(-18 145 116)"/>
+    <ellipse cx="502" cy="654" rx="26" ry="62" transform="rotate(34 502 654)"/>
+    <ellipse cx="455" cy="704" rx="18" ry="48" transform="rotate(18 455 704)"/>
+  </g>
+  <rect x="70" y="86" width="460" height="628" rx="28" fill="#0b1f12" fill-opacity=".64" stroke="#86efac" stroke-opacity=".32"/>
+  <text x="300" y="230" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" letter-spacing="5" fill="#bef264">NATURE OUTDOOR</text>
+  <text x="300" y="333" text-anchor="middle" font-family="Georgia, serif" font-size="62" fill="#ffffff">Laras</text>
+  <text x="300" y="388" text-anchor="middle" font-family="Georgia, serif" font-size="38" fill="#bef264">&amp;</text>
+  <text x="300" y="450" text-anchor="middle" font-family="Georgia, serif" font-size="62" fill="#ffffff">Bagas</text>
+  <path d="M178 504 C242 472 358 472 422 504" fill="none" stroke="#bef264" stroke-width="2"/>
+  <text x="300" y="560" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#dcfce7">Garden Party Wedding</text>
+  <text x="300" y="600" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#bbf7d0">24 December 2026</text>
+  <rect x="192" y="646" width="216" height="50" rx="25" fill="#bef264"/>
+  <text x="300" y="678" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#0b1f12">OPEN MAP</text>
+</svg>

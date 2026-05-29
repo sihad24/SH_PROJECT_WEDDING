@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="800" viewBox="0 0 600 800" role="img" aria-labelledby="title desc">
+  <title id="title">Royal Gold wedding invitation template preview</title>
+  <desc id="desc">Dark royal wedding invitation preview with gold ornaments.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#090909"/>
+      <stop offset="0.55" stop-color="#17110a"/>
+      <stop offset="1" stop-color="#3b2604"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fde68a"/>
+      <stop offset="0.45" stop-color="#d4af37"/>
+      <stop offset="1" stop-color="#8a5b0a"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="36%" r="45%">
+      <stop offset="0" stop-color="#facc15" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <rect width="600" height="800" fill="url(#halo)"/>
+  <rect x="38" y="42" width="524" height="716" rx="18" fill="none" stroke="url(#gold)" stroke-width="3"/>
+  <rect x="58" y="62" width="484" height="676" rx="12" fill="none" stroke="#facc15" stroke-opacity=".28"/>
+  <path d="M88 132 C156 78 228 78 300 132 C372 78 444 78 512 132" fill="none" stroke="url(#gold)" stroke-width="3"/>
+  <path d="M88 668 C156 722 228 722 300 668 C372 722 444 722 512 668" fill="none" stroke="url(#gold)" stroke-width="3"/>
+  <circle cx="300" cy="242" r="82" fill="#111111" stroke="url(#gold)" stroke-width="5"/>
+  <text x="300" y="223" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#fef3c7">Romeo</text>
+  <text x="300" y="263" text-anchor="middle" font-family="Georgia, serif" font-size="25" fill="#fef3c7">&amp; Juliet</text>
+  <line x1="190" y1="333" x2="410" y2="333" stroke="url(#gold)" stroke-width="2"/>
+  <text x="300" y="392" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" letter-spacing="4" fill="#facc15">ROYAL GOLD</text>
+  <text x="300" y="440" text-anchor="middle" font-family="Georgia, serif" font-size="42" fill="#ffffff">Wedding Day</text>
+  <text x="300" y="494" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#d1d5db">Minggu, 24 Desember 2026</text>
+  <rect x="177" y="555" width="246" height="54" rx="27" fill="url(#gold)"/>
+  <text x="300" y="589" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#0a0a0a">BUKA UNDANGAN</text>
+  <circle cx="88" cy="88" r="10" fill="#facc15"/>
+  <circle cx="512" cy="88" r="10" fill="#facc15"/>
+  <circle cx="88" cy="712" r="10" fill="#facc15"/>
+  <circle cx="512" cy="712" r="10" fill="#facc15"/>
+</svg>

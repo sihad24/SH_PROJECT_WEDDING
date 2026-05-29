@@ -1,0 +1,13 @@
+{
+  "name": "shihad-project",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static website for SHIHAD_Project digital wedding invitation service.",
+  "scripts": {
+    "check": "node -e \"const fs=require('fs'); for (const file of ['index.html','demo.html']) { const html=fs.readFileSync(file,'utf8'); const scripts=[...html.matchAll(/<script(?![^>]*src=)[^>]*>([\\\\s\\\\S]*?)<\\\\/script>/gi)].map(m=>m[1]); scripts.forEach((code,i)=>{ new Function(code); console.log(file+' script '+(i+1)+' ok'); }); }\""
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.0",
+    "tailwindcss": "^4.3.0"
+  }
+}
